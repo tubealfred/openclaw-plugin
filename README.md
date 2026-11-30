@@ -18,6 +18,8 @@ Free accounts start with 50 credits. The free allowance resets to 50 each month 
 - A TubeAlfred account.
 - A TubeAlfred API key with `youtube.read` for YouTube tools and `billing.read` for billing usage.
 
+For credit monitoring outside OpenClaw, see the [REST billing summary](https://tubealfred.com/docs/guides/api-concepts#check-credit-balance-and-usage).
+
 Create an API key in TubeAlfred:
 
 ```text
